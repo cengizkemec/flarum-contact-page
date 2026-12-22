@@ -7,6 +7,14 @@ and the project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.2.1] - 2026-12-22
+
+### Fixed
+
+- Republished the Flarum 2.1 release with fresh Packagist metadata after the
+  initial v1.2.0 tag was re-pointed, so Packagist now reports the correct
+  `flarum/core` `^2.1.0` requirement.
+
 ## [1.2.0] - 2026-12-22
 
 ### Changed
