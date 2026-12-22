@@ -7,8 +7,17 @@ let priority = 10000;
 
 const t = (key: string, params: Record<string, unknown> = {}) => app.translator.trans(`cengizkemec-contact-page.admin.${key}`, params);
 
+let currentSection = 'general';
+
 const section = (key: string): void => {
-  admin.customSetting(() => <h3 className="ExtensionPage-subHeader ContactPageSettings-section">{t(`sections.${key}`)}</h3>, (priority -= 10));
+  currentSection = key;
+  admin.section(
+    () => ({
+      id: key,
+      label: t(`sections.${key}`),
+    }),
+    (priority -= 10)
+  );
 };
 
 const setting = (
@@ -17,18 +26,22 @@ const setting = (
   extra: Record<string, unknown> | (() => Record<string, unknown>) = {},
   helpKey: string | null = `${key}_help`
 ): void => {
-  admin.setting(() => {
-    const help = helpKey ? t(`settings.${helpKey}`) : undefined;
-    const extraValues = typeof extra === 'function' ? extra() : extra;
+  admin.setting(
+    () => {
+      const help = helpKey ? t(`settings.${helpKey}`) : undefined;
+      const extraValues = typeof extra === 'function' ? extra() : extra;
 
-    return {
-      setting: PREFIX + key,
-      label: t(`settings.${key}_label`),
-      help,
-      type,
-      ...extraValues,
-    } as any;
-  }, (priority -= 10));
+      return {
+        setting: PREFIX + key,
+        section: currentSection,
+        label: t(`settings.${key}_label`),
+        help,
+        type,
+        ...extraValues,
+      } as any;
+    },
+    (priority -= 10)
+  );
 };
 
 section('general');

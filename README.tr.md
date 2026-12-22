@@ -1,10 +1,10 @@
-# Flarum 2.0 için İletişim Sayfası
+# Flarum 2.1 için İletişim Sayfası
 
 [![Backend](https://github.com/cengizkemec/flarum-contact-page/actions/workflows/backend.yml/badge.svg)](https://github.com/cengizkemec/flarum-contact-page/actions/workflows/backend.yml)
 [![Frontend](https://github.com/cengizkemec/flarum-contact-page/actions/workflows/frontend.yml/badge.svg)](https://github.com/cengizkemec/flarum-contact-page/actions/workflows/frontend.yml)
 [![Lisans: MIT](https://img.shields.io/badge/lisans-MIT-blue.svg)](LICENSE)
 
-Flarum 2.0 için yapılandırılabilir, spam korumalı bir iletişim sayfası. Foruma
+Flarum 2.1 için yapılandırılabilir, spam korumalı bir iletişim sayfası. Foruma
 native görünümlü `/contact` sayfası, yönetilebilir bir kenar çubuğu bağlantısı ve
 dinamik bir iletişim formu ekler. Ayrı bir SMTP yapılandırması oluşturmaz;
 Flarum'un mevcut posta altyapısını kullanır.
@@ -46,14 +46,14 @@ Flarum'un mevcut posta altyapısını kullanır.
 
 | Bileşen | Desteklenen |
 | --- | --- |
-| Flarum | 2.0.0 veya üzeri |
+| Flarum | 2.1.0 veya üzeri |
 | PHP | 8.3 veya üzeri |
 | Veritabanı | MySQL 8+, MariaDB 10.6+, PostgreSQL 10+, SQLite 3.35+ |
 | Posta | Flarum'da yapılandırılmış ve gerçekten gönderim yapabilen bir posta sürücüsü |
 
-Bu depodaki test paketi Flarum **2.0.2**, PHP **8.4.27** ve SQLite ile
+Bu depodaki test paketi Flarum **2.1.0**, PHP **8.4.27** ve SQLite ile
 çalıştırılmıştır. Flarum'un kendi paket kısıtı PHP `^8.3` gerektirir; GitHub
-Actions matrisi PHP 8.3 ve 8.4 sürümlerini kapsar.
+Actions matrisi PHP 8.3, 8.4, 8.5 ve 8.6 sürümlerini kapsar.
 
 ## Kurulum
 

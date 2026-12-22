@@ -7,6 +7,15 @@ and the project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-22
+
+### Changed
+
+- Added Flarum 2.1 support and bumped `flarum/core` to `^2.1.0`.
+- Updated the test matrix to PHP 8.3, 8.4, 8.5 and 8.6.
+- Updated the frontend toolchain to `flarum-webpack-config` 3.1 and Prettier 3.
+- Admin settings now use Flarum 2.1 section groups instead of custom headings.
+
 ## [1.1.0] - 2026-11-02
 
 ### Added

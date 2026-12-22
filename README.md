@@ -1,12 +1,12 @@
-# Contact Page for Flarum 2.0
+# Contact Page for Flarum 2.1
 
 [![Backend](https://github.com/cengizkemec/flarum-contact-page/actions/workflows/backend.yml/badge.svg)](https://github.com/cengizkemec/flarum-contact-page/actions/workflows/backend.yml)
 [![Frontend](https://github.com/cengizkemec/flarum-contact-page/actions/workflows/frontend.yml/badge.svg)](https://github.com/cengizkemec/flarum-contact-page/actions/workflows/frontend.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Flarum 2.0](https://img.shields.io/badge/Flarum-2.0-%23e7672e.svg)](https://flarum.org)
+[![Flarum 2.1](https://img.shields.io/badge/Flarum-2.1-%23e7672e.svg)](https://flarum.org)
 [![PHP 8.3+](https://img.shields.io/badge/PHP-8.3%2B-777bb4.svg)](https://www.php.net)
 
-A configurable, production-oriented contact page for Flarum 2.0. It adds a
+A configurable, production-oriented contact page for Flarum 2.1. It adds a
 native `/contact` page, a configurable sidebar link, a dynamic contact form,
 and layered spam protection — without adding another SMTP configuration layer.
 
@@ -43,14 +43,14 @@ Turkish documentation: [README.tr.md](README.tr.md)
 
 | Component | Supported |
 | --- | --- |
-| Flarum | 2.0.0 or newer |
+| Flarum | 2.1.0 or newer |
 | PHP | 8.3 or newer |
 | Database | MySQL 8+, MariaDB 10.6+, PostgreSQL 10+, SQLite 3.35+ |
 | Mail | Any mail driver configured in Flarum that can actually deliver mail |
 
-The test suite in this repository was executed against Flarum **2.0.2** on
+The test suite in this repository was executed against Flarum **2.1.0** on
 PHP **8.4.27** with SQLite. Flarum's own package constraint requires PHP
-`^8.3`; the GitHub Actions matrix covers PHP 8.3 and 8.4.
+`^8.3`; the GitHub Actions matrix covers PHP 8.3, 8.4, 8.5 and 8.6.
 
 ## Installation
 
